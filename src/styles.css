@@ -694,7 +694,7 @@ h1 {
 .tools-toolbar .category-filters button:hover { color: #31475c; }
 .tools-toolbar .category-filters button[aria-pressed="true"] { color: #d99b00; }
 .tools-toolbar .category-filters button[aria-pressed="true"]::after { background: #e9ad00; left: 0; right: 0; height: 2px; }
-#main-content .directory { border-top: 0; padding-top: 12px; }
+#main-content .directory { border-top: 0; padding-top: 24px; }
 @media (max-width: 1000px) {
   #main-content .tools-toolbar { gap: 24px; }
   .tools-toolbar .category-filters { gap: 14px; }
@@ -770,7 +770,7 @@ h1 {
   .category-icon svg { width: 18px; height: 18px; }
   .tool-category ul { margin-top: 2px; }
   .tool-link { justify-content: flex-start; overflow-wrap: anywhere; }
-  #main-content .directory { padding-top: 6px; padding-bottom: 20px; }
+  #main-content .directory { padding-top: 14px; padding-bottom: 20px; }
   #main-content .tools-toolbar { gap: 8px; padding-block: 12px 6px; }
   .footer-inner { padding-block: 10px; }
   .footer-links { gap: 16px; }
