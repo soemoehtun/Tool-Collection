@@ -688,7 +688,7 @@ h1 {
 .tools-toolbar .clear-search { min-width: 26px; min-height: 30px; padding: 0; color: #627487; flex-shrink: 0; }
 .tools-toolbar .category-filters { display: flex; align-items: center; margin-left: auto; gap: 14px; flex-shrink: 0; }
 .tools-toolbar .category-filters button {
-  min-height: 42px; padding: 10px 0; font-size: 11px; font-weight: 500;
+  min-height: 42px; padding: 10px 0; font-size: 11px; font-weight: 600;
   letter-spacing: .6px; text-transform: uppercase; color: #7e8591;
 }
 .tools-toolbar .category-filters button:hover { color: #31475c; }
