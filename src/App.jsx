@@ -31,19 +31,7 @@ export default function App() {
         Skip to content
       </a>
       <div id="top" />
-      <Header onHome={resetFilters} />
-      <main id="main-content" className="container" tabIndex={-1}>
-        <h1 id="page-heading" className="sr-only">
-          Tool Collection
-        </h1>
-        <div className="tools-toolbar">
-          <SearchBar
-            query={query}
-            setQuery={setQuery}
-            count={filteredTools.length}
-            filtered={filterCategory !== "all"}
-            inputRef={inputRef}
-          />
+      <Header onHome={resetFilters}>
           <div
             className="category-filters"
             role="group"
@@ -60,6 +48,20 @@ export default function App() {
               </button>
             ))}
           </div>
+      </Header>
+      <main id="main-content" className="container" tabIndex={-1}>
+        <h1 id="page-heading" className="sr-only">
+          Tool Collection
+        </h1>
+        <div className="tools-toolbar">
+          <SearchBar
+            query={query}
+            setQuery={setQuery}
+            count={filteredTools.length}
+            filtered={filterCategory !== "all"}
+            inputRef={inputRef}
+          />
+
         </div>
         <ToolDirectory
           tools={filteredTools}

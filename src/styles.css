@@ -567,7 +567,7 @@ h1 {
   padding-bottom: 18px;
 }
 
-/* Search and category filters share a compact, single-row toolbar. */
+/* Search toolbar. */
 .tools-toolbar {
   padding-block: 22px;
 }
@@ -774,4 +774,38 @@ h1 {
   #main-content .tools-toolbar { gap: 8px; padding-block: 12px 6px; }
   .footer-inner { padding-block: 10px; }
   .footer-links { gap: 16px; }
+}
+
+/* Category navigation sits alongside the brand in the navy header. */
+.site-header {
+  background: #063461;
+  border-bottom: 0;
+}
+.site-header .header-inner { min-height: 64px; gap: 28px; }
+.site-header .category-filters { margin-left: auto; gap: 22px; }
+.site-header .category-filters button {
+  min-height: 64px;
+  padding: 18px 0;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .2px;
+  text-transform: uppercase;
+}
+.site-header .category-filters button:hover,
+.site-header .category-filters button[aria-pressed="true"] { color: var(--amber); }
+.site-header .category-filters button[aria-pressed="true"]::after {
+  background: var(--amber);
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+@media (max-width: 800px) {
+  .site-header .header-inner { flex-wrap: wrap; gap: 0; padding-top: 12px; padding-bottom: 0; }
+  .site-header .brand { min-height: 32px; }
+  .site-header .category-filters {
+    width: 100%; min-width: 0; overflow-x: auto; gap: 18px; margin-top: 5px;
+  }
+  .site-header .category-filters button { min-height: 44px; padding-block: 12px; font-size: 10px; }
+  html { scroll-padding-top: 110px; }
 }
