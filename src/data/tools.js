@@ -1,0 +1,103 @@
+export const tools = [
+  {
+    category: "map",
+    url: "https://point-file-creator.vercel.app/",
+    name: "Point File Creator",
+    id: "point-file-creator",
+    keywords: "coordinates kml csv points",
+  },
+  {
+    category: "map",
+    url: "https://engineering-parameter-creator.vercel.app/",
+    name: "Engineering Parameter Creator",
+    id: "engineering-parameter-creator",
+    keywords: "telecom network parameters",
+  },
+  {
+    category: "map",
+    url: "https://site-to-site-distance-calculator.vercel.app/",
+    name: "Site to Site Distance Calculator",
+    id: "site-to-site-distance-calculator",
+    keywords: "distance sites geography",
+  },
+  {
+    category: "map",
+    url: "https://sector-to-site-distance-calculator.vercel.app/",
+    name: "Sector to Site Distance Calculator",
+    id: "sector-to-site-distance-calculator",
+    keywords: "distance sectors geography",
+  },
+  {
+    category: "map",
+    url: "https://antenna-tilt-coverage-visualization.vercel.app/",
+    name: "Antenna Tilt & Coverage",
+    id: "antenna-tilt-coverage",
+    keywords: "antenna radio tilt coverage rf",
+  },
+  {
+    category: "map",
+    url: "https://gis-join-studio.vercel.app/",
+    name: "GIS Join Studio",
+    id: "gis-join-studio",
+    keywords: "gis join data geography",
+  },
+  {
+    category: "excel",
+    url: "https://rowtocolumn.vercel.app/",
+    name: "Row to Column Converter",
+    id: "row-to-column-converter",
+    keywords: "spreadsheet transpose rows columns",
+  },
+  {
+    category: "excel",
+    url: "https://combine-file.vercel.app/",
+    name: "Combine & Split File",
+    id: "combine-split-file",
+    keywords: "spreadsheet merge split files",
+  },
+  {
+    category: "kpi",
+    url: "https://github.com/soemoehtun/KPI-Pivot-Chart-Create/releases/tag/V1.2",
+    name: "KPI Pivot Chart Creator (Windows)",
+    id: "kpi-pivot-chart-creator-windows",
+    keywords: "network performance reporting charts",
+  },
+  {
+    category: "calc",
+    url: "https://rf-power.vercel.app/",
+    name: "dBm to Watts Converter",
+    id: "dbm-to-watts-converter",
+    keywords: "radio power rf conversion",
+  },
+];
+
+export const categories = [
+  {
+    id: "map",
+    label: "Map Tools",
+    nav: "Map",
+    description: "Plan, measure, and visualize.",
+    icon: "map",
+  },
+  {
+    id: "excel",
+    label: "Excel Tools",
+    nav: "Excel",
+    description: "Make your data work for you.",
+    icon: "table",
+  },
+  {
+    id: "kpi",
+    label: "KPI Tools",
+    nav: "KPI",
+    description: "Turn network data into insight.",
+    icon: "chart",
+  },
+  {
+    id: "calc",
+    label: "Calculator Tools",
+    nav: "Calculators",
+    description: "Get the numbers you need.",
+    icon: "calculator",
+  },
+];
