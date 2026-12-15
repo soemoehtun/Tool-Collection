@@ -25,9 +25,6 @@ function ToolCategory({ category, tools }) {
       aria-labelledby={`heading-${category.id}`}
     >
       <div className="category-heading">
-        <div className="category-icon">
-          <Icon name={category.icon} size={19} />
-        </div>
         <h3 id={`heading-${category.id}`}>{category.label}</h3>
       </div>
       <ul>
