@@ -835,7 +835,7 @@ body { background: var(--page); }
   padding: 7px 16px;
   color: var(--ink);
   font-weight: 500;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
 }
 .tool-category .tool-link:hover { background: var(--hover); color: var(--link); text-decoration: none; }
@@ -850,7 +850,7 @@ body { background: var(--page); }
 @media (max-width: 620px) {
   .directory-grid { gap: 20px; }
   .tool-category .category-heading { padding: 7px 16px; }
-  .tool-category .tool-link { padding: 8px 16px; font-size: 13px; }
+  .tool-category .tool-link { padding: 8px 16px; font-size: 14px; }
 }
 
 :root[data-theme="light"] {
