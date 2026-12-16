@@ -10,7 +10,7 @@
   background: #fff;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
-  --navy: #102f50;
+  --navy: #063461;
   --link: #225c91;
   --muted: #627182;
   --line: #dce3e9;
@@ -776,41 +776,11 @@ h1 {
   .footer-links { gap: 16px; }
 }
 
-/* Category navigation sits alongside the brand in the navy header. */
-.site-header {
-  background: #063461;
-  border-bottom: 0;
-}
-.site-header .header-inner { min-height: 64px; gap: 28px; }
-.site-header .category-filters { margin-left: auto; gap: 22px; }
-.site-header .category-filters button {
-  min-height: 64px;
-  padding: 18px 0;
-  color: #fff;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: .2px;
-  text-transform: uppercase;
-}
-.site-header .category-filters button:hover,
-.site-header .category-filters button[aria-pressed="true"] { color: var(--amber); }
-.site-header .category-filters button[aria-pressed="true"]::after {
-  background: var(--amber);
-  bottom: 0;
-  left: 0;
-  right: 0;
-}
-@media (max-width: 800px) {
-  .site-header .header-inner { flex-wrap: wrap; gap: 0; padding-top: 12px; padding-bottom: 0; }
-  .site-header .brand { min-height: 32px; }
-  .site-header .category-filters {
-    width: 100%; min-width: 0; overflow-x: auto; gap: 18px; margin-top: 5px;
-  }
-  .site-header .category-filters button { min-height: 44px; padding-block: 12px; font-size: 10px; }
-  html { scroll-padding-top: 110px; }
-}
+/* The brand and group title bars share the same navy palette. */
+.site-header { background: var(--navy); border-bottom: 0; }
+.site-header .header-inner { min-height: 64px; padding-block: 12px; }
 
-/* Tool groups use teal title bars and individually separated link rows. */
+/* Tool groups use navy title bars and individually separated link rows. */
 body { background: #f5f7f8; }
 .directory-grid { align-items: start; gap: 24px; }
 .tool-category {
@@ -825,7 +795,7 @@ body { background: #f5f7f8; }
   padding: 13px 16px;
   margin: 0;
   border: 0;
-  background: #073b4c;
+  background: var(--navy);
 }
 .tool-category .category-heading h3 {
   color: #fff;
@@ -842,7 +812,7 @@ body { background: #f5f7f8; }
   font-size: 13px;
   line-height: 1.6;
 }
-.tool-category .tool-link:hover { background: #f7fafb; color: #073b4c; text-decoration: none; }
+.tool-category .tool-link:hover { background: #f7fafb; color: var(--navy); text-decoration: none; }
 .tool-category .tool-link:focus-visible { outline-offset: -3px; }
 .tools-toolbar .search-field { background: #fff; }
 @media (max-width: 620px) {
