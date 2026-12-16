@@ -865,13 +865,16 @@ body { background: var(--page); }
   --shadow: 0 6px 20px #2a241018, 0 2px 5px #2a24100d;
 }
 :root[data-theme="light"] .tools-toolbar .search-field {
-  background: var(--heading-bg);
+  background: var(--card);
   border-color: #c9c7c0;
 }
 :root[data-theme="light"] .tools-toolbar .search-field:focus-within {
   border-color: var(--link);
 }
-:root[data-theme="light"] .site-header,
+:root[data-theme="light"] .site-header {
+  background: var(--page);
+  border-bottom-color: var(--line);
+}
 :root[data-theme="light"] .tool-category .category-heading {
   border-bottom-color: #c9c7c0;
 }
