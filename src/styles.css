@@ -893,3 +893,22 @@ body { background: var(--page); }
   color: var(--muted);
 }
 .theme-toggle:hover { color: var(--ink); background: var(--hover); }
+
+/* Compact social footer with a monospace label and standalone icons. */
+.footer-links { gap: 10px; }
+.footer-social-label {
+  margin-right: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.footer-links a {
+  justify-content: center;
+  width: 40px;
+  min-height: 40px;
+  color: var(--ink);
+  border-radius: 5px;
+}
+.footer-links a svg { width: 25px; height: 25px; }
+.footer-links a:hover { color: var(--link); background: var(--hover); }
