@@ -783,7 +783,7 @@ h1 {
 .brand-mark i { background: #fff; }
 .brand-mark i:last-child { background: #b9c7d5; }
 .footer-inner, .footer-inner strong, .footer-links a { color: #737373; }
-.site-header .header-inner { min-height: 48px; padding-block: 8px; }
+.site-header .header-inner { min-height: 64px; padding-block: 12px; }
 
 /* Tool groups use navy title bars and individually separated link rows. */
 body { background: #f8f8f8; }
