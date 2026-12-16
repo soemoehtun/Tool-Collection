@@ -785,7 +785,7 @@ h1 {
 .footer-inner, .footer-inner strong, .footer-links a { color: #737373; }
 .site-header .header-inner { min-height: 64px; padding-block: 12px; }
 
-/* Tool groups use gray title bars and individually separated link rows. */
+/* Tool groups use navy title bars and individually separated link rows. */
 body { background: #f8f8f8; }
 .directory-grid { align-items: start; gap: 24px; }
 .tool-category {
@@ -801,11 +801,11 @@ body { background: #f8f8f8; }
   padding: 7px 16px;
   margin: 0;
   border: 0;
-  background: var(--heading-bg);
-  border-bottom: 1px solid #c9c9c9;
+  background: #102f50;
+  border-bottom: 1px solid #102f50;
 }
 .tool-category .category-heading h3 {
-  color: #102f50;
+  color: #fff;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0;
