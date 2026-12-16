@@ -864,6 +864,10 @@ body { background: var(--page); }
   --button-hover: #edebe5;
   --shadow: 0 6px 20px #2a241018, 0 2px 5px #2a24100d;
 }
+:root[data-theme="light"] .tool-category .category-heading {
+  background: #e5e3dc;
+}
+
 .theme-toggle {
   display: inline-grid;
   place-items: center;
