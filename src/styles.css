@@ -740,9 +740,10 @@ h1 {
 /* Visible search field in the left toolbar corner. */
 .tools-toolbar .search-area,
 .tools-toolbar .search-area.is-expanded {
-  width: 260px;
+  width: 360px;
   min-width: 0;
-  flex: 0 1 260px;
+  max-width: 360px;
+  flex: 0 1 360px;
 }
 .tools-toolbar .search-field {
   border-color: #8fa4b8;
