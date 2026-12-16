@@ -11,7 +11,7 @@
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   --ink: #333;
-  --heading-bg: #d6d6d6;
+  --heading-bg: #102f50;
   --link: #555;
   --muted: #737373;
   --line: #e2e2e2;
@@ -777,13 +777,13 @@ h1 {
   .footer-links { gap: 16px; }
 }
 
-/* Header and group titles share the same gray surface. */
-.site-header { background: var(--heading-bg); color: var(--ink); border-bottom: 1px solid #c9c9c9; }
-.site-header .brand { color: var(--ink); }
-.brand-mark i { background: #555; }
-.brand-mark i:last-child { background: #bbb; }
+/* Header and group titles share the same navy surface. */
+.site-header { background: var(--heading-bg); color: #fff; border-bottom: 1px solid var(--heading-bg); }
+.site-header .brand { color: #fff; }
+.brand-mark i { background: #fff; }
+.brand-mark i:last-child { background: #b9c7d5; }
 .footer-inner, .footer-inner strong, .footer-links a { color: #737373; }
-.site-header .header-inner { min-height: 64px; padding-block: 12px; }
+.site-header .header-inner { min-height: 48px; padding-block: 8px; }
 
 /* Tool groups use navy title bars and individually separated link rows. */
 body { background: #f8f8f8; }
@@ -801,8 +801,8 @@ body { background: #f8f8f8; }
   padding: 7px 16px;
   margin: 0;
   border: 0;
-  background: #102f50;
-  border-bottom: 1px solid #102f50;
+  background: var(--heading-bg);
+  border-bottom: 1px solid var(--heading-bg);
 }
 .tool-category .category-heading h3 {
   color: #fff;
