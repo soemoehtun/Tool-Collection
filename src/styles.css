@@ -16,7 +16,7 @@
   --page: #0b0d12;
   --card: #16191f;
   --ink: #f3f4f7;
-  --heading-bg: #0b0d12;
+  --heading-bg: #22262f;
   --link: #4a8bff;
   --muted: #a2a7b2;
   --line: #272b34;
@@ -941,7 +941,8 @@ body { background: var(--page); }
   .site-header .brand-name { font-size: 14px; }
 }
 
+:root[data-theme="dark"] .site-header,
 :root[data-theme="dark"] .tool-category .category-heading {
-  background: #22262f;
+  background: var(--heading-bg);
   border-bottom-color: #3e434d;
 }
