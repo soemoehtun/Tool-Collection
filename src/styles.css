@@ -780,6 +780,7 @@ h1 {
 /* Header and group titles share the same navy surface. */
 .site-header { background: var(--heading-bg); color: #fff; border-bottom: 1px solid var(--heading-bg); }
 .site-header .brand { color: #fff; }
+.site-header .brand-name { color: #fff; font-weight: 700; }
 .brand-mark i { background: #fff; }
 .brand-mark i:last-child { background: #b9c7d5; }
 .footer-inner, .footer-inner strong, .footer-links a { color: #737373; }
@@ -793,7 +794,7 @@ body { background: #f8f8f8; }
   background: #fff;
   border-radius: 6px;
   border: 1px solid #dedede;
-  box-shadow: 0 2px 6px #00000004;
+  box-shadow: 0 4px 14px #102f5014, 0 1px 3px #102f500a;
 }
 .tool-category .category-heading {
   display: flex;
