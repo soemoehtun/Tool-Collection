@@ -791,23 +791,23 @@ body { background: #f5f7f8; }
 }
 .tool-category .category-heading {
   display: flex;
-  min-height: 48px;
-  padding: 13px 16px;
+  min-height: 42px;
+  padding: 11px 16px;
   margin: 0;
   border: 0;
   background: var(--navy);
 }
 .tool-category .category-heading h3 {
   color: #fff;
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0;
 }
 .tool-category ul { margin: 0; }
 .tool-category li + li { border-top: 1px solid #dedede; }
 .tool-category .tool-link {
-  min-height: 46px;
-  padding: 12px 16px;
+  min-height: 36px;
+  padding: 7px 16px;
   color: #555;
   font-size: 13px;
   line-height: 1.6;
@@ -817,6 +817,6 @@ body { background: #f5f7f8; }
 .tools-toolbar .search-field { background: #fff; }
 @media (max-width: 620px) {
   .directory-grid { gap: 20px; }
-  .tool-category .category-heading { padding: 14px 16px; }
-  .tool-category .tool-link { padding: 13px 16px; font-size: 14px; }
+  .tool-category .category-heading { padding: 11px 16px; }
+  .tool-category .tool-link { padding: 8px 16px; font-size: 14px; }
 }
