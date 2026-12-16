@@ -6,16 +6,19 @@
     BlinkMacSystemFont,
     "Segoe UI",
     sans-serif;
-  color: #404040;
-  background: #fff;
+  color-scheme: dark;
+  color: var(--ink);
+  background: var(--page);
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
-  --ink: #333;
-  --heading-bg: #102f50;
-  --link: #555;
-  --muted: #737373;
-  --line: #e2e2e2;
-  --amber: #888;
+  --page: #191919;
+  --card: #262626;
+  --ink: #ededed;
+  --heading-bg: #282828;
+  --link: #e5e5a2;
+  --muted: #c5c5c5;
+  --line: #414141;
+  --amber: #e5e5a2;
 }
 * {
   box-sizing: border-box;
@@ -777,30 +780,32 @@ h1 {
   .footer-links { gap: 16px; }
 }
 
-/* Header and group titles share the same navy surface. */
+/* Charcoal surfaces and pale olive accents match the reference palette. */
 .site-header,
 .tool-category .category-heading {
   background: var(--heading-bg);
-  color: #fff;
-  border-bottom: 1px solid var(--heading-bg);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
 }
 .site-header { box-shadow: none; }
-.site-header .brand { color: #fff; }
-.site-header .brand-name { color: #fff; font-weight: 700; }
-.brand-mark i { background: #fff; }
-.brand-mark i:last-child { background: #b9c7d5; }
-.footer-inner, .footer-inner strong, .footer-links a { color: #737373; }
+.site-header .brand { color: var(--ink); }
+.site-header .brand-name { color: var(--ink); font-weight: 700; }
+.brand-mark i { background: var(--ink); }
+.brand-mark i:last-child { background: var(--link); }
+.footer-inner, .footer-inner strong { color: var(--muted); }
+.footer-links a { color: var(--link); }
+.site-footer, .skip-link { background: var(--page); }
 .site-header .header-inner { min-height: 64px; padding-block: 12px; }
 
-/* Tool groups use navy title bars and individually separated link rows. */
-body { background: #f8f8f8; }
+/* Tool groups use charcoal title bars and individually separated link rows. */
+body { background: var(--page); }
 .directory-grid { align-items: start; gap: 24px; }
 .tool-category {
   overflow: hidden;
-  background: #fff;
+  background: var(--card);
   border-radius: 6px;
-  border: 1px solid #dedede;
-  box-shadow: 0 4px 14px #102f5014, 0 1px 3px #102f500a;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 14px #00000030, 0 1px 3px #00000020;
 }
 .tool-category .category-heading {
   display: flex;
@@ -808,30 +813,33 @@ body { background: #f8f8f8; }
   padding: 7px 16px;
   margin: 0;
   border: 0;
-  border-bottom: 1px solid var(--heading-bg);
+  border-bottom: 1px solid var(--line);
 }
 .tool-category .category-heading h3 {
-  color: #fff;
+  color: var(--ink);
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0;
 }
 .tool-category ul { margin: 0; }
-.tool-category li + li { border-top: 1px solid #e8e8e8; }
+.tool-category li + li { border-top: 1px solid var(--line); }
 .tool-category .tool-link {
   min-height: 36px;
   padding: 7px 16px;
-  color: #454545;
+  color: var(--link);
   font-weight: 500;
   font-size: 12px;
   line-height: 1.6;
 }
-.tool-category .tool-link:hover { background: #f5f5f5; color: var(--ink); text-decoration: none; }
+.tool-category .tool-link:hover { background: #303030; color: var(--ink); text-decoration: none; }
 .tool-category .tool-link:focus-visible { outline-offset: -3px; }
-.tools-toolbar .search-field { background: #fff; border-color: #bdbdbd; }
-.tools-toolbar .search-field:focus-within { border-color: #777; }
-.search-trigger, .tools-toolbar .search-field > svg, .tools-toolbar .clear-search { color: #777; }
-.tools-toolbar input::placeholder { color: #888; }
+.tools-toolbar .search-field { background: var(--card); border-color: var(--line); }
+.tools-toolbar .search-field:focus-within { border-color: var(--link); }
+.search-trigger, .tools-toolbar .search-field > svg, .tools-toolbar .clear-search { color: var(--muted); }
+.tools-toolbar input::placeholder { color: var(--muted); }
+.search-trigger:hover, .search-button:hover { background: #3b3b3b; color: var(--ink); }
+.search-button { background: #303030; border-color: var(--line); color: var(--ink); }
+.search-meta, .empty-state { color: var(--muted); }
 @media (max-width: 620px) {
   .directory-grid { gap: 20px; }
   .tool-category .category-heading { padding: 7px 16px; }
