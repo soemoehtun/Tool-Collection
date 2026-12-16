@@ -11,17 +11,17 @@
   background: var(--page);
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
-  --page: #191919;
-  --card: #262626;
-  --ink: #ededed;
-  --heading-bg: #282828;
-  --link: #e5e5a2;
-  --muted: #c5c5c5;
-  --line: #414141;
-  --amber: #e5e5a2;
-  --hover: #303030;
-  --button-hover: #3b3b3b;
-  --shadow: 0 4px 14px #00000030, 0 1px 3px #00000020;
+  --page: #0b0d12;
+  --card: #16191f;
+  --ink: #f3f4f7;
+  --heading-bg: #0b0d12;
+  --link: #4a8bff;
+  --muted: #a2a7b2;
+  --line: #272b34;
+  --amber: #4a8bff;
+  --hover: #1d2129;
+  --button-hover: #22262f;
+  --shadow: 0 4px 14px #00000020;
 }
 * {
   box-sizing: border-box;
@@ -783,7 +783,7 @@ h1 {
   .footer-links { gap: 16px; }
 }
 
-/* Charcoal surfaces and pale olive accents match the reference palette. */
+/* Fairway-inspired warm light surfaces and slate dark surfaces. */
 .site-header,
 .tool-category .category-heading {
   background: var(--heading-bg);
@@ -796,7 +796,8 @@ h1 {
 .brand-mark i { background: var(--ink); }
 .brand-mark i:last-child { background: var(--link); }
 .footer-inner, .footer-inner strong { color: var(--muted); }
-.footer-links a { color: var(--link); }
+.footer-links a { color: var(--muted); }
+.footer-links a:hover { color: var(--link); }
 .site-footer, .skip-link { background: var(--page); }
 .site-header .header-inner { min-height: 64px; padding-block: 10px; }
 
@@ -829,12 +830,12 @@ body { background: var(--page); }
 .tool-category .tool-link {
   min-height: 36px;
   padding: 7px 16px;
-  color: var(--link);
+  color: var(--ink);
   font-weight: 500;
   font-size: 12px;
   line-height: 1.6;
 }
-.tool-category .tool-link:hover { background: var(--hover); color: var(--ink); text-decoration: none; }
+.tool-category .tool-link:hover { background: var(--hover); color: var(--link); text-decoration: none; }
 .tool-category .tool-link:focus-visible { outline-offset: -3px; }
 .tools-toolbar .search-field { background: var(--card); border-color: var(--line); }
 .tools-toolbar .search-field:focus-within { border-color: var(--link); }
@@ -851,17 +852,17 @@ body { background: var(--page); }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --page: #fff;
-  --card: #fafafa;
-  --ink: #222;
-  --heading-bg: #f0f0f0;
-  --link: #6d6d00;
-  --muted: #606060;
-  --line: #e5e5e5;
-  --amber: #6d6d00;
-  --hover: #f0f0f0;
-  --button-hover: #e0e0e0;
-  --shadow: 0 4px 14px #0000000a, 0 1px 3px #00000005;
+  --page: #f5f4f0;
+  --card: #fff;
+  --ink: #15171c;
+  --heading-bg: #f5f4f0;
+  --link: #1f5fd9;
+  --muted: #5f636c;
+  --line: #e3e1da;
+  --amber: #1f5fd9;
+  --hover: #faf9f6;
+  --button-hover: #edebe5;
+  --shadow: 0 4px 14px #2a24100b;
 }
 .theme-toggle {
   display: inline-grid;
@@ -872,8 +873,9 @@ body { background: var(--page); }
   margin-left: auto;
   padding: 0;
   border: 0;
-  border-radius: 6px;
-  background: transparent;
+  border-radius: 50%;
+  background: var(--card);
+  border: 1px solid var(--line);
   color: var(--muted);
 }
 .theme-toggle:hover { color: var(--ink); background: var(--hover); }

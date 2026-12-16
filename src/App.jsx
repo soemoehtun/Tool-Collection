@@ -12,7 +12,7 @@ export default function App() {
   function toggleTheme() {
     const next = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
-    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#282828" : "#f0f0f0";
+    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#0b0d12" : "#f5f4f0";
     try { localStorage.setItem("smt-theme", next); } catch {}
     setTheme(next);
   }
