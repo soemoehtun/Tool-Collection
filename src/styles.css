@@ -900,7 +900,7 @@ body { background: var(--page); }
 /* Compact social footer with a monospace label and standalone icons. */
 .footer-links { gap: 2px; }
 .footer-social-label {
-  margin-right: 4px;
+  margin-right: -4px;
   font-family: inherit;
   font-size: 13px;
   color: var(--ink);
@@ -939,4 +939,9 @@ body { background: var(--page); }
   .header-actions { gap: 0; }
   .site-header .brand { gap: 9px; white-space: normal; }
   .site-header .brand-name { font-size: 14px; }
+}
+
+:root[data-theme="dark"] .tool-category .category-heading {
+  background: #22262f;
+  border-bottom-color: #3e434d;
 }
