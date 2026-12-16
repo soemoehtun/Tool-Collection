@@ -834,7 +834,7 @@ body { background: var(--page); }
   min-height: 36px;
   padding: 7px 16px;
   color: var(--ink);
-  font-weight: 500;
+  font-weight: 600;
   font-size: 13px;
   line-height: 1.6;
 }
