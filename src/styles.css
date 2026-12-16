@@ -898,7 +898,7 @@ body { background: var(--page); }
 .theme-toggle:hover { color: var(--ink); background: var(--hover); }
 
 /* Compact social footer with a monospace label and standalone icons. */
-.footer-links { gap: 4px; margin-left: 0; }
+.footer-links { gap: 2px; }
 .footer-social-label {
   margin-right: 4px;
   font-family: inherit;
@@ -908,7 +908,7 @@ body { background: var(--page); }
 }
 .footer-links a {
   justify-content: center;
-  width: 40px;
+  width: 32px;
   min-height: 40px;
   color: var(--ink);
   border-radius: 5px;

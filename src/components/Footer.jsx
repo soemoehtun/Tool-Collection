@@ -2,6 +2,9 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
+        <p>
+          © {new Date().getFullYear()} <strong>SMT - Tool Collection</strong>
+        </p>
         <nav className="footer-links" aria-label="Profile links">
           <span className="footer-social-label">Find me on</span>
           <a href="https://github.com/soemoehtun" aria-label="GitHub (opens in a new tab)" title="GitHub" target="_blank" rel="noopener noreferrer">
