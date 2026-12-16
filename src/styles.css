@@ -657,7 +657,7 @@ h1 {
 .site-header .header-inner { display: flex; align-items: center; min-height: 58px; }
 #main-content .tools-toolbar {
   display: flex; align-items: center; justify-content: space-between;
-  gap: 32px; padding-block: 18px 14px; flex-wrap: nowrap;
+  gap: 32px; padding-block: 18px 10px; flex-wrap: nowrap;
 }
 .tools-toolbar .search-area {
   width: 32px; min-width: 32px; max-width: 260px; flex: 0 0 32px; margin: 0;
@@ -695,7 +695,7 @@ h1 {
 .tools-toolbar .category-filters button:hover { color: #31475c; }
 .tools-toolbar .category-filters button[aria-pressed="true"] { color: #d99b00; }
 .tools-toolbar .category-filters button[aria-pressed="true"]::after { background: #e9ad00; left: 0; right: 0; height: 2px; }
-#main-content .directory { border-top: 0; padding-top: 24px; }
+#main-content .directory { border-top: 0; padding-top: 16px; }
 @media (max-width: 1000px) {
   #main-content .tools-toolbar { gap: 24px; }
   .tools-toolbar .category-filters { gap: 10px; }
@@ -771,7 +771,7 @@ h1 {
   .category-icon svg { width: 18px; height: 18px; }
   .tool-category ul { margin-top: 2px; }
   .tool-link { justify-content: flex-start; overflow-wrap: anywhere; }
-  #main-content .directory { padding-top: 14px; padding-bottom: 20px; }
+  #main-content .directory { padding-top: 10px; padding-bottom: 20px; }
   #main-content .tools-toolbar { gap: 8px; padding-block: 12px 6px; }
   .footer-inner { padding-block: 10px; }
   .footer-links { gap: 16px; }
@@ -797,15 +797,15 @@ body { background: #f8f8f8; }
 }
 .tool-category .category-heading {
   display: flex;
-  min-height: 42px;
-  padding: 11px 16px;
+  min-height: 34px;
+  padding: 7px 16px;
   margin: 0;
   border: 0;
   background: var(--heading-bg);
   border-bottom: 1px solid #c9c9c9;
 }
 .tool-category .category-heading h3 {
-  color: #292929;
+  color: #102f50;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0;
@@ -827,6 +827,6 @@ body { background: #f8f8f8; }
 .tools-toolbar input::placeholder { color: #888; }
 @media (max-width: 620px) {
   .directory-grid { gap: 20px; }
-  .tool-category .category-heading { padding: 11px 16px; }
+  .tool-category .category-heading { padding: 7px 16px; }
   .tool-category .tool-link { padding: 8px 16px; font-size: 13px; }
 }
