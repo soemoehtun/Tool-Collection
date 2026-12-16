@@ -875,8 +875,8 @@ body { background: var(--page); }
   border-color: var(--link);
 }
 :root[data-theme="light"] .site-header {
-  background: var(--page);
-  border-bottom-color: var(--line);
+  background: var(--heading-bg);
+  border-bottom-color: #c9c7c0;
 }
 :root[data-theme="light"] .tool-category .category-heading {
   border-bottom-color: #c9c7c0;
@@ -913,7 +913,7 @@ body { background: var(--page); }
   color: var(--ink);
   border-radius: 5px;
 }
-.footer-links a svg { width: 25px; height: 25px; }
+.footer-links a svg { width: 20px; height: 20px; }
 .footer-links a:hover { color: var(--link); background: var(--hover); }
 
 /* Simple header actions match the reference's unboxed line icons. */
