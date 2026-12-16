@@ -855,7 +855,7 @@ body { background: var(--page); }
   --page: #f5f4f0;
   --card: #fff;
   --ink: #15171c;
-  --heading-bg: #f5f4f0;
+  --heading-bg: #e5e3dc;
   --link: #1f5fd9;
   --muted: #5f636c;
   --line: #e3e1da;
@@ -864,10 +864,6 @@ body { background: var(--page); }
   --button-hover: #edebe5;
   --shadow: 0 6px 20px #2a241018, 0 2px 5px #2a24100d;
 }
-:root[data-theme="light"] .tool-category .category-heading {
-  background: #e5e3dc;
-}
-
 .theme-toggle {
   display: inline-grid;
   place-items: center;
