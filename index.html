@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#102f50" />
+    <meta name="theme-color" content="#282828" />
+    <script>
+      (() => {
+        let theme;
+        try { theme = localStorage.getItem("smt-theme"); } catch {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#282828" : "#f0f0f0";
+      })();
+    </script>
     <meta
       name="description"
       content="Find mapping, Excel, KPI analysis, and calculator tools in the SMT Tool Collection. Search all 10 tools in one practical directory."

@@ -7,6 +7,15 @@ import Footer from "./components/Footer";
 
 export default function App() {
   const [query, setQuery] = useState("");
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "dark");
+
+  function toggleTheme() {
+    const next = theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#282828" : "#f0f0f0";
+    try { localStorage.setItem("smt-theme", next); } catch {}
+    setTheme(next);
+  }
   const inputRef = useRef(null);
   const term = query.trim().toLowerCase();
   const filteredTools = tools.filter((tool) => {
@@ -28,7 +37,7 @@ export default function App() {
         Skip to content
       </a>
       <div id="top" />
-      <Header onHome={resetFilters} />
+      <Header onHome={resetFilters} theme={theme} onToggleTheme={toggleTheme} />
       <main id="main-content" className="container" tabIndex={-1}>
         <h1 id="page-heading" className="sr-only">
           Tool Collection
