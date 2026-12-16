@@ -1,5 +1,3 @@
-import Icon from "./Icon";
-
 export function Brand() {
   return (
     <>
@@ -14,7 +12,7 @@ export function Brand() {
   );
 }
 
-export default function Header({ onHome, theme, onToggleTheme, searchOpen, onToggleSearch, searchButtonRef }) {
+export default function Header({ onHome, theme, onToggleTheme }) {
   return (
     <header className="site-header">
       <div className="container header-inner">
@@ -27,11 +25,6 @@ export default function Header({ onHome, theme, onToggleTheme, searchOpen, onTog
           <Brand />
         </a>
         <div className="header-actions">
-        <button type="button" className="header-search-toggle" aria-label="Search tools"
-          aria-expanded={searchOpen} aria-controls="tool-search-panel"
-          onClick={onToggleSearch} ref={searchButtonRef}>
-          <Icon name="search" size={20} />
-        </button>
         <button
           type="button"
           className="theme-toggle"

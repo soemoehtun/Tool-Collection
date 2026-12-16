@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { categories, tools } from "./data/tools";
 import Header from "./components/Header";
 import SearchBar from "./components/SearchBar";
@@ -7,18 +7,6 @@ import Footer from "./components/Footer";
 
 export default function App() {
   const [query, setQuery] = useState("");
-  const [searchOpen, setSearchOpen] = useState(false);
-  const searchButtonRef = useRef(null);
-
-  function closeSearch() {
-    setQuery("");
-    setSearchOpen(false);
-    searchButtonRef.current?.focus();
-  }
-
-  useEffect(() => {
-    if (searchOpen) inputRef.current?.focus();
-  }, [searchOpen]);
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "dark");
 
   function toggleTheme() {
@@ -49,22 +37,19 @@ export default function App() {
         Skip to content
       </a>
       <div id="top" />
-      <Header onHome={resetFilters} theme={theme} onToggleTheme={toggleTheme}
-        searchOpen={searchOpen} searchButtonRef={searchButtonRef}
-        onToggleSearch={() => searchOpen ? closeSearch() : setSearchOpen(true)} />
+      <Header onHome={resetFilters} theme={theme} onToggleTheme={toggleTheme} />
       <main id="main-content" className="container" tabIndex={-1}>
         <h1 id="page-heading" className="sr-only">
           Tool Collection
         </h1>
-        {searchOpen && <div id="tool-search-panel" className="tools-toolbar">
+        <div id="tool-search-panel" className="tools-toolbar">
           <SearchBar
             query={query}
             setQuery={setQuery}
             count={filteredTools.length}
             inputRef={inputRef}
-            onClose={closeSearch}
           />
-        </div>}
+        </div>
         <ToolDirectory
           tools={filteredTools}
           query={term}

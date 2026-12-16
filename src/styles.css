@@ -900,7 +900,7 @@ body { background: var(--page); }
 /* Compact social footer with a monospace label and standalone icons. */
 .footer-links { gap: 2px; }
 .footer-social-label {
-  margin-right: -4px;
+  margin-right: 0;
   font-family: inherit;
   font-size: 13px;
   color: var(--ink);
@@ -908,7 +908,8 @@ body { background: var(--page); }
 }
 .footer-links a {
   justify-content: center;
-  width: 32px;
+  width: 28px;
+  flex: 0 0 28px;
   min-height: 40px;
   color: var(--ink);
   border-radius: 5px;
@@ -918,8 +919,7 @@ body { background: var(--page); }
 
 /* Simple header actions match the reference's unboxed line icons. */
 .header-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-.header-actions .theme-toggle,
-.header-search-toggle {
+.header-actions .theme-toggle {
   display: inline-grid;
   place-items: center;
   flex: 0 0 44px;

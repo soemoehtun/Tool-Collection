@@ -1,13 +1,13 @@
 import Icon from "./Icon";
 import { categories, tools } from "../data/tools";
 
-export default function SearchBar({ query, setQuery, count, inputRef, filtered, onClose }) {
+export default function SearchBar({ query, setQuery, count, inputRef, filtered }) {
 
   return (
     <div className="search-area" onKeyDown={event => {
       if (event.key === "Escape") {
         setQuery("");
-        onClose?.();
+        inputRef.current?.blur();
       }
     }}>
       <form role="search" onSubmit={event => event.preventDefault()}>
