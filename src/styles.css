@@ -11,6 +11,7 @@
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   --ink: #333;
+  --heading-bg: #d6d6d6;
   --link: #555;
   --muted: #737373;
   --line: #e2e2e2;
@@ -71,7 +72,7 @@ p {
   margin: 0;
 }
 .container {
-  max-width: 1200px;
+  max-width: 1440px;
   margin-inline: auto;
   padding-inline: 36px;
 }
@@ -401,7 +402,7 @@ h1 {
 }
 @media (min-width: 1600px) {
   .container {
-    max-width: 1260px;
+    max-width: 1560px;
   }
   .intro {
     padding-top: 14px;
@@ -776,8 +777,8 @@ h1 {
   .footer-links { gap: 16px; }
 }
 
-/* A white header and gray group titles keep the palette neutral. */
-.site-header { background: #fff; color: var(--ink); border-bottom: 1px solid var(--line); }
+/* Header and group titles share the same gray surface. */
+.site-header { background: var(--heading-bg); color: var(--ink); border-bottom: 1px solid #c9c9c9; }
 .site-header .brand { color: var(--ink); }
 .brand-mark i { background: #555; }
 .brand-mark i:last-child { background: #bbb; }
@@ -800,7 +801,7 @@ body { background: #f8f8f8; }
   padding: 11px 16px;
   margin: 0;
   border: 0;
-  background: #d6d6d6;
+  background: var(--heading-bg);
   border-bottom: 1px solid #c9c9c9;
 }
 .tool-category .category-heading h3 {
