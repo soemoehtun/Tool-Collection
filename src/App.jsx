@@ -1,9 +1,9 @@
 import { useRef, useState } from "react";
 import { categories, tools } from "./data/tools";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import SearchBar from "./components/SearchBar";
 import ToolDirectory from "./components/ToolDirectory";
-import Footer from "./components/Footer";
 
 export default function App() {
   const [query, setQuery] = useState("");
@@ -12,7 +12,7 @@ export default function App() {
   function toggleTheme() {
     const next = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
-    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#22262f" : "#e5e3dc";
+    document.querySelector('meta[name="theme-color"]').content = next === "dark" ? "#212529" : "#343a40";
     try { localStorage.setItem("smt-theme", next); } catch {}
     setTheme(next);
   }
