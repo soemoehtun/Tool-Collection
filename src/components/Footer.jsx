@@ -7,22 +7,73 @@ export default function Footer() {
         </p>
         <nav className="footer-links" aria-label="Profile links">
           <span className="footer-social-label">Find me on</span>
-          <a href="https://github.com/soemoehtun" aria-label="GitHub (opens in a new tab)" title="GitHub" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 .75a11.25 11.25 0 0 0-3.558 21.923c.563.104.77-.244.77-.542 0-.267-.01-1.154-.015-2.094-3.13.68-3.79-1.326-3.79-1.326-.512-1.3-1.25-1.646-1.25-1.646-1.022-.7.077-.685.077-.685 1.13.08 1.725 1.16 1.725 1.16 1.005 1.722 2.637 1.224 3.28.936.102-.728.393-1.225.715-1.507-2.499-.285-5.126-1.25-5.126-5.563 0-1.23.44-2.235 1.16-3.023-.117-.285-.503-1.43.11-2.98 0 0 .945-.302 3.095 1.155a10.79 10.79 0 0 1 5.634 0c2.15-1.457 3.094-1.155 3.094-1.155.614 1.55.228 2.695.112 2.98.722.788 1.158 1.793 1.158 3.023 0 4.324-2.631 5.275-5.138 5.554.404.35.763 1.04.763 2.095 0 1.512-.014 2.731-.014 3.102 0 .3.202.65.774.54A11.251 11.251 0 0 0 12 .75Z" />
+          <a
+            href="https://github.com/soemoehtun"
+            className="footer-icon-link footer-icon-link--github"
+            aria-label="GitHub (opens in a new tab)"
+            title="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              className="icon-github"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                fill="#181717"
+                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+              />
             </svg>
-
           </a>
-          <a href="https://soemoetun.vercel.app/" aria-label="Portfolio (opens in a new tab)" title="Portfolio" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <rect x="3" y="7" width="18" height="14" rx="2" />
-              <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a22 22 0 0 0 18 0M12 12v3" />
+          <a
+            href="https://soemoetun.vercel.app/"
+            className="footer-icon-link footer-icon-link--portfolio"
+            aria-label="Portfolio website (opens in a new tab)"
+            title="Portfolio"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              className="icon-globe"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.9" />
+              <path
+                d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"
+                stroke="#0284C7"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
             </svg>
-
           </a>
-          <a href="https://www.linkedin.com/in/soe-moe-tun-04346b186/" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.46 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.29 10.85H15.8V14.1c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.51V9.2h2.83v1.3h.04c.39-.75 1.36-1.55 2.79-1.55 2.98 0 3.58 1.96 3.58 4.51v5.29Z" />
+          <a
+            href="https://www.linkedin.com/in/soe-moe-tun-04346b186/"
+            className="footer-icon-link footer-icon-link--linkedin"
+            aria-label="LinkedIn (opens in a new tab)"
+            title="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              className="icon-linkedin"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <rect width="24" height="24" rx="4" fill="#0A66C2" />
+              <path
+                fill="#ffffff"
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564v11.452z"
+              />
             </svg>
           </a>
         </nav>

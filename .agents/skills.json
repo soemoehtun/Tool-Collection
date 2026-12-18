@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "path": "~/.gemini/config/plugins/personal-agent-library/skills",
+      "include_only": [
+        "ui-ux-pro-max",
+        "senior-frontend",
+        "react-best-practices",
+        "verification-before-completion"
+      ]
+    }
+  ]
+}
